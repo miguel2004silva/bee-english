@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Bee English | Aulas de Inglês para Crianças e Iniciantes</title>
+  <meta name="description" content="Aulas de inglês lúdicas, dinâmicas e personalizadas com a Teacher Débora. Presencial em Belo Horizonte e Online para todo o Brasil. Agende uma aula experimental!">
+  <meta name="keywords" content="inglês para crianças, aulas de inglês iniciante, professora de inglês Belo Horizonte, Bee English Débora, aprender inglês brincando">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wa.me/5531998919900">
+  <meta property="og:title" content="Bee English | Aulas de Inglês Divertidas e Lúdicas">
+  <meta property="og:description" content="Aprenda inglês com quem faz aprender ser divertido! Aulas com a Teacher Débora. Agende sua aula experimental no WhatsApp.">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="honeycomb-pattern">
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container">
+      <a href="#" class="logo-container" aria-label="Bee English Home">
+        <!-- Logo SVG loaded locally -->
+        <img src="assets/logo.svg" alt="Bee English Logo">
+      </a>
+      
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#funcionamento" class="nav-link">Como Funciona</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <a href="https://wa.me/5531998919900" target="_blank" class="btn btn-whatsapp" style="padding: 10px 20px; font-size: 1rem;">
+          <i class="fa-brands fa-whatsapp"></i> Fale no WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">🐝 Welcome to Bee English!</div>
+          <h1 class="hero-title">
+            <span>Aprenda inglês</span> com quem faz aprender ser divertido!
+          </h1>
+          <p class="hero-description">
+            Aulas de inglês lúdicas e acolhedoras pensadas especialmente para <strong>crianças</strong> e <strong>iniciantes</strong>. O empurrãozinho que você ou seu filho precisam para dar os primeiros passos no novo idioma com confiança!
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.me/5531998919900" target="_blank" class="btn btn-whatsapp">
+              <i class="fa-brands fa-whatsapp"></i> Fale no WhatsApp
+            </a>
+            <a href="#sobre" class="btn btn-secondary">
+              Conhecer Método
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="teacher-frame">
+            <img src="assets/debora_teacher.png" alt="Teacher Débora sorrindo em sua sala de aula amigável">
+          </div>
+          <!-- Animated Mascot Bee inline to style elements via CSS -->
+          <div class="mascot-container" id="heroMascot">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+              <defs>
+                <linearGradient id="hero-wing-grad-left" x1="1" y1="0.5" x2="0" y2="0.5">
+                  <stop offset="0%" stop-color="#E3F2FD" stop-opacity="0.85"/>
+                  <stop offset="100%" stop-color="#90CAF9" stop-opacity="0.5"/>
+                </linearGradient>
+                <linearGradient id="hero-wing-grad-right" x1="0" y1="0.5" x2="1" y2="0.5">
+                  <stop offset="0%" stop-color="#E3F2FD" stop-opacity="0.85"/>
+                  <stop offset="100%" stop-color="#90CAF9" stop-opacity="0.5"/>
+                </linearGradient>
+              </defs>
+              <g class="bee-group">
+                <!-- Antennas -->
+                <path d="M 90,45 Q 80,25 90,15" fill="none" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/>
+                <path d="M 110,45 Q 120,25 110,15" fill="none" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/>
+                
+                <!-- Left Legs -->
+                <path d="M 80,75 Q 60,70 55,80" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 80,90 Q 55,90 53,100" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 80,105 Q 60,115 63,125" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+                
+                <!-- Right Legs -->
+                <path d="M 120,75 Q 140,70 145,80" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 120,90 Q 145,90 147,100" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 120,105 Q 140,115 137,125" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+
+                <!-- Left Wings (Grouped for flap animation) -->
+                <g class="left-wing-group" style="transform-origin: 88px 60px;">
+                  <path d="M 88,60 C 60,45 15,55 20,80 C 25,100 60,90 88,70" fill="url(#hero-wing-grad-left)" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+                  <path d="M 90,75 C 65,70 30,80 35,98 C 40,115 70,105 90,85" fill="url(#hero-wing-grad-left)" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+                </g>
+                
+                <!-- Right Wings (Grouped for flap animation) -->
+                <g class="right-wing-group" style="transform-origin: 112px 60px;">
+                  <path d="M 112,60 C 140,45 185,55 180,80 C 175,100 140,90 112,70" fill="url(#hero-wing-grad-right)" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+                  <path d="M 110,75 C 135,70 170,80 165,98 C 160,115 130,105 110,85" fill="url(#hero-wing-grad-right)" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+                </g>
+
+                <!-- Abdomen -->
+                <g class="abdomen">
+                  <path d="M 78,90 C 70,120 80,155 100,165 C 120,155 130,120 122,90 Z" fill="#FFCA28" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+                  <!-- Stripes -->
+                  <path d="M 77,110 C 85,120 115,120 123,110 C 124,118 120,125 118,128 C 110,133 90,133 82,128 Z" fill="#1A1A1A"/>
+                  <path d="M 82,136 C 90,143 110,143 118,136 C 116,142 112,148 110,150 C 105,154 95,154 90,150 Z" fill="#1A1A1A"/>
+                  <!-- Stinger -->
+                  <path d="M 98,163 L 102,163 L 100,172 Z" fill="#1A1A1A"/>
+                </g>
+                
+                <!-- Thorax -->
+                <ellipse cx="100" cy="75" rx="25" ry="22" fill="#FFC107" stroke="#1A1A1A" stroke-width="4"/>
+                
+                <!-- Head -->
+                <ellipse cx="100" cy="50" rx="18" ry="15" fill="#1A1A1A"/>
+                <!-- Cute Eyes -->
+                <circle cx="93" cy="48" r="3" fill="#FFFFFF"/>
+                <circle cx="107" cy="48" r="3" fill="#FFFFFF"/>
+              </g>
+            </svg>
+          </div>
+          <!-- Dotted Trail SVG behind the frame -->
+          <svg class="hero-trail" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 140 Q40 90 90 120 T140 30" stroke="#FFC107" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 8"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section (Sobre a escolinha) -->
+  <section id="sobre" class="about">
+    <div class="container">
+      <div class="section-title-wrapper reveal">
+        <span class="section-badge">Sobre a Escolinha</span>
+        <h2 class="section-title">O Jeito Bee de Aprender</h2>
+        <p class="section-subtitle">Acreditamos que aprender inglês não precisa ser uma tarefa difícil ou cansativa. Pode ser lúdico, divertido e muito afetuoso!</p>
+      </div>
+      
+      <div class="about-content-wrapper reveal">
+        <div class="about-intro-img">
+          <!-- A placeholder style or simple graphic to match -->
+          <div style="background-color: var(--color-primary-light); padding: 20px; text-align: center;">
+             <img src="assets/logo.svg" alt="Bee English Logo" style="max-height: 250px; margin: 0 auto;">
+          </div>
+        </div>
+        <div class="about-intro-text">
+          <h3>Hello, eu sou a Débora! 👋</h3>
+          <p>
+            Sou <strong>professora de inglês há 6 anos</strong> e estudante de Direito. Criei a <strong>Bee English</strong> com o propósito de oferecer um ensino humanizado e sob medida.
+          </p>
+          <p>
+            Nossa metodologia é focada em <strong>crianças e iniciantes</strong>, combinando dinâmicas lúdicas com um ambiente acolhedor, onde errar faz parte do processo e vencer a timidez acontece de forma totalmente natural.
+          </p>
+        </div>
+      </div>
+
+      <!-- Differentials Cards Grid -->
+      <div class="cards-grid">
+        <!-- Card 1 -->
+        <div class="card reveal">
+          <div class="card-icon">🐝</div>
+          <h3 class="card-title">Aulas Divertidas e Dinâmicas</h3>
+          <p class="card-text">Utilizamos jogos, músicas, contação de histórias e brincadeiras para fixar o vocabulário de forma natural e sem decoreba.</p>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="card reveal">
+          <div class="card-icon">📚</div>
+          <h3 class="card-title">Método Adaptado para Você</h3>
+          <p class="card-text">Sem materiais padronizados e sem graça. O planejamento das aulas é feito sob medida para os interesses e ritmo de cada aluno.</p>
+        </div>
+        
+        <!-- Card 3 -->
+        <div class="card reveal">
+          <div class="card-icon">👩‍🏫</div>
+          <h3 class="card-title">Acompanhamento Próximo</h3>
+          <p class="card-text">Aulas individuais (VIP) ou em turmas super reduzidas. Isso garante que a professora dê atenção total a cada dúvida e evolução.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="funcionamento" class="how-it-works">
+    <div class="container">
+      <div class="section-title-wrapper reveal">
+        <span class="section-badge">Para Quem é & Como Funciona</span>
+        <h2 class="section-title">Encontre o Formato Ideal</h2>
+        <p class="section-subtitle">Temos a estrutura perfeita para atender quem está começando do absoluto zero no inglês.</p>
+      </div>
+      
+      <div class="how-grid reveal">
+        <!-- Box 1: Publico -->
+        <div class="how-box">
+          <h3><span>👦</span> Para Quem É?</h3>
+          
+          <div class="how-item">
+            <div class="how-item-number">1</div>
+            <div>
+              <h4 class="how-item-title">Crianças (a partir dos 4 anos)</h4>
+              <p class="how-item-desc">Aulas super divertidas e focadas na sonoridade e na fala lúdica, ideais para o desenvolvimento infantil.</p>
+            </div>
+          </div>
+          
+          <div class="how-item">
+            <div class="how-item-number">2</div>
+            <div>
+              <h4 class="how-item-title">Jovens e Adultos Iniciantes</h4>
+              <p class="how-item-desc">Para quem nunca estudou inglês antes ou tem bloqueio com metodologias tradicionais muito formais.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Box 2: Formatos -->
+        <div class="how-box">
+          <h3><span>🎒</span> Como Funciona?</h3>
+          
+          <div class="how-item">
+            <div class="how-item-number">✓</div>
+            <div>
+              <h4 class="how-item-title">Aulas Online ou Presenciais</h4>
+              <p class="how-item-desc">Aulas presenciais (região de Belo Horizonte/MG) ou online dinâmicas, com recursos digitais interativos.</p>
+            </div>
+          </div>
+          
+          <div class="how-item">
+            <div class="how-item-number">✓</div>
+            <div>
+              <h4 class="how-item-title">VIP ou Pequenos Grupos</h4>
+              <p class="how-item-desc">Escolha entre aulas particulares focadas nas suas metas individuais ou turmas com amigos/familiares.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action (CTA) Section -->
+  <section id="contato" class="cta-section">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <h2 class="cta-title">Quer ver como aprender inglês é divertido?</h2>
+        <p class="cta-desc">Fale agora mesmo com a professora Débora no WhatsApp e agende uma aula experimental para você ou seu filho!</p>
+        <a href="https://wa.me/5531998919900" target="_blank" class="btn btn-whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <img src="assets/logo.svg" alt="Bee English Logo Logo" style="filter: brightness(0) invert(1);">
+        </div>
+        
+        <div class="footer-links">
+          <a href="#sobre" class="footer-link">Sobre</a>
+          <a href="#funcionamento" class="footer-link">Como Funciona</a>
+          <a href="#contato" class="footer-link">Contato</a>
+        </div>
+        
+        <div class="footer-socials">
+          <a href="https://instagram.com/bee_englishclass" target="_blank" class="social-btn" aria-label="Instagram da Bee English">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/5531998919900" target="_blank" class="social-btn" aria-label="WhatsApp da Bee English">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+        
+        <div class="footer-copy">
+          <p>&copy; 2026 Bee English com Débora Deodato. Todos os direitos reservados. Feito com 💛</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Widget -->
+  <div class="whatsapp-widget">
+    <div class="whatsapp-bubble" id="whatsappBubble">
+      Olá! Dúvidas? Fale comigo! 🐝
+    </div>
+    <a href="https://wa.me/5531998919900" target="_blank" class="whatsapp-widget-btn" id="whatsappWidget" aria-label="Falar no WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span class="whatsapp-badge">1</span>
+    </a>
+  </div>
+
+  <!-- Custom Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
